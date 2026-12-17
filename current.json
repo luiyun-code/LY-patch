@@ -1,0 +1,22 @@
+{
+  "schema": 3,
+  "product": "LiuYun",
+  "platform": "windows-x86_64",
+  "generation": "WIN-D",
+  "base_version": "0.10.0",
+  "latest_version": "0.10.1",
+  "password_sha256": "fc35ea1e0361a8055b28787297e8aa33b1008d9841a1309d5bbfd31c8799b867",
+  "patches": [
+    {
+      "id": "v0.10.0-to-v0.10.1",
+      "from": "0.10.0",
+      "to": "0.10.1",
+      "file": "patches/v0.10.0-to-v0.10.1.lypatch",
+      "sha256": "2fe210979c6603ab6a3c10d9300da84e5d65518c7f17ede55d889b248c482a0b",
+      "bytes": 2090697,
+      "lock": "patches/v0.10.0-to-v0.10.1.lylock",
+      "lock_sha256": "2e60d7309761c28b41bf52eb2a3ff0fc65a8215964fc835091d8db6ec8865fcf",
+      "notes": "測試線上更新：只更改版本號，功能與 0.10.0 相同。"
+    }
+  ]
+}
