@@ -2,7 +2,7 @@
  "format": 1,
  "patch": "v0.10.0-to-v0.10.1",
  "key_id": "fc35ea1e0361a805",
- "lock": "7xWMhimdDcavchHU5mkX2gHbEbbp8Q//qWtvwQZpzDyVyJwkhldfZshm2vLRrn4PSL/ZTgJKdduRoN0t",
- "bytes": 2090669,
- "sha256": "9998b3dc3a7468372609ea495dc9682b6e4940431e2e0825831c5504725817b8"
+ "lock": "bVjmxgAKM3E2mTO0FVx2s7vtM6Z2ynerrIuY7R0O0oayNTSTuojegPN1F45IVNO77KNzBpZS9edZueSb",
+ "bytes": 2110751,
+ "sha256": "d713d2c9e73b0446c4d03ad999087a706538269d7885a7ec37633e8e75143ac0"
 }

@@ -12,11 +12,11 @@
       "from": "0.10.0",
       "to": "0.10.1",
       "file": "patches/v0.10.0-to-v0.10.1.lypatch",
-      "sha256": "2fe210979c6603ab6a3c10d9300da84e5d65518c7f17ede55d889b248c482a0b",
-      "bytes": 2090697,
+      "sha256": "bf05307beb32175fde58bc7280363fb93dfd6f255d7cccf9650b1ec6ec02b916",
+      "bytes": 2110779,
       "lock": "patches/v0.10.0-to-v0.10.1.lylock",
-      "lock_sha256": "2e60d7309761c28b41bf52eb2a3ff0fc65a8215964fc835091d8db6ec8865fcf",
-      "notes": "測試線上更新：只更改版本號，功能與 0.10.0 相同。"
+      "lock_sha256": "8362949197124783f8847b762069192bb09ecb1c2edc6f5434cb61f0de2996d1",
+      "notes": "修正：更新時檢查檔案太慢的問題。這次更新仍會比較久，從下一次更新開始會明顯變快。"
     }
   ]
 }
