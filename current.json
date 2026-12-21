@@ -4,7 +4,7 @@
   "platform": "windows-x86_64",
   "generation": "WIN-D",
   "base_version": "0.10.0",
-  "latest_version": "0.10.1",
+  "latest_version": "0.10.2",
   "password_sha256": "fc35ea1e0361a8055b28787297e8aa33b1008d9841a1309d5bbfd31c8799b867",
   "patches": [
     {
@@ -17,6 +17,17 @@
       "lock": "patches/v0.10.0-to-v0.10.1.lylock",
       "lock_sha256": "8362949197124783f8847b762069192bb09ecb1c2edc6f5434cb61f0de2996d1",
       "notes": "修正：更新時檢查檔案太慢的問題。這次更新仍會比較久，從下一次更新開始會明顯變快。"
+    },
+    {
+      "id": "v0.10.1-to-v0.10.2",
+      "from": "0.10.1",
+      "to": "0.10.2",
+      "file": "patches/v0.10.1-to-v0.10.2.lypatch",
+      "sha256": "371843cad5f20403ced7aecc26c9f0a3025bf1145138dd142285ad08426caf00",
+      "bytes": 2213370,
+      "lock": "patches/v0.10.1-to-v0.10.2.lylock",
+      "lock_sha256": "b1e370a3abc00e7f9bc913fee7e95228ce075f30f3c2785b912c7fb2d770f893",
+      "notes": "XPS：全圖可以直接看與調整積分曲線，也能加入或移除元素；新增 Shirley、IterShir、Linear、None、Flat 五種背景（BC 面板也有）；面板改為「樣品／積分方式／資料庫」三個分頁；右鍵選單顯示 eV、可用週期表選元素與自訂峰；滾輪可縮放 Y；輸出時可選擇是否顯示分峰與標線。"
     }
   ]
 }
