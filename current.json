@@ -4,7 +4,7 @@
   "platform": "windows-x86_64",
   "generation": "WIN-D",
   "base_version": "0.10.0",
-  "latest_version": "0.10.2",
+  "latest_version": "0.10.3",
   "password_sha256": "fc35ea1e0361a8055b28787297e8aa33b1008d9841a1309d5bbfd31c8799b867",
   "patches": [
     {
@@ -28,6 +28,17 @@
       "lock": "patches/v0.10.1-to-v0.10.2.lylock",
       "lock_sha256": "b1e370a3abc00e7f9bc913fee7e95228ce075f30f3c2785b912c7fb2d770f893",
       "notes": "XPS：全圖可以直接看與調整積分曲線，也能加入或移除元素；新增 Shirley、IterShir、Linear、None、Flat 五種背景（BC 面板也有）；面板改為「樣品／積分方式／資料庫」三個分頁；右鍵選單顯示 eV、可用週期表選元素與自訂峰；滾輪可縮放 Y；輸出時可選擇是否顯示分峰與標線。"
+    },
+    {
+      "id": "v0.10.2-to-v0.10.3",
+      "from": "0.10.2",
+      "to": "0.10.3",
+      "file": "patches/v0.10.2-to-v0.10.3.lypatch",
+      "sha256": "9f2d4f846ccfd831a10b3f0acb3e95a17a8d4e64ad8bb7c18abb8497b49af293",
+      "bytes": 2973833,
+      "lock": "patches/v0.10.2-to-v0.10.3.lylock",
+      "lock_sha256": "b028eeea808a083759a1a7cab0208299a622c8b9e45477b76f5c4787dead8f0f",
+      "notes": "檔案佇列：XPS 樣品也能用 PgUp／PgDown 切換。工作簿：插入或刪除欄列後，曲線、擬合、遮罩都會跟著正確的數據；公式支援 and／or／not。匯入：不等長的並排欄位、逗號小數、單位列。擬合：衰減擬合排除上升段，遠離零點的指數與多項式結果與誤差正確。圖形：對數座標的提示值正確。復原／重做、自動儲存、含小數點的檔名等多項錯誤修正，並修正 EPR 成分匯出可能覆蓋原始數據的問題。"
     }
   ]
 }
