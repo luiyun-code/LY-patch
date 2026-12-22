@@ -4,7 +4,7 @@
   "platform": "windows-x86_64",
   "generation": "WIN-D",
   "base_version": "0.10.0",
-  "latest_version": "0.10.5",
+  "latest_version": "0.10.8",
   "password_sha256": "fc35ea1e0361a8055b28787297e8aa33b1008d9841a1309d5bbfd31c8799b867",
   "patches": [
     {
@@ -50,6 +50,17 @@
       "lock": "patches/v0.10.3-to-v0.10.5.lylock",
       "lock_sha256": "8428aac9cb16014c0bafbcd450c8f37511793e322a68f2eee0b99f1af3533c74",
       "notes": "基線校正（BC）：改成「背景校正」與「方法」兩個分頁；方法清單依 EPR／XPS／其他資料顯示，也可以顯示全部；滑鼠停在方法或設定上會顯示說明與上下限；新增「EPR 共振腔背景 — 自動扣除」與「扣除背景光譜」；匯出選項會記住。數據處理：可以選檔案佇列、專案數據或其他檔案來運算。檔案佇列：點檔案時在同一個視窗顯示；檔案資訊可以複製。主視窗：右側功能列可以拖曳排列；Ctrl+W 關閉視窗；可以隱藏光譜；視窗會一起放大與還原。"
+    },
+    {
+      "id": "v0.10.5-to-v0.10.8",
+      "from": "0.10.5",
+      "to": "0.10.8",
+      "file": "patches/v0.10.5-to-v0.10.8.lypatch",
+      "sha256": "ecc0e2fff0a7351427dc55342b7703bf52baf0250f4cf8506eca5a7c811751b9",
+      "bytes": 2370743,
+      "lock": "patches/v0.10.5-to-v0.10.8.lylock",
+      "lock_sha256": "f77b2c39f01e76485ccd2667d01b24248bb8b032ff92842e38ec9497815fb251",
+      "notes": "新模組 VM（IR、Raman、FS5、TRPL）與 ICP；VM 分成三頁，內含背景校正、th 線 peaklist、批次匯出（SPA、CSV、圖片、PDF 套組、ZIP）；新的 IR、Raman 背景校正方法；修正 PgUp/PgDown 換檔後的座標軸。"
     }
   ]
 }
