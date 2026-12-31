@@ -1,0 +1,22 @@
+{
+  "schema": 3,
+  "product": "LiuYun",
+  "platform": "windows-x86_64",
+  "generation": "WIN-E",
+  "base_version": "1.0.1",
+  "latest_version": "1.0.5",
+  "password_sha256": "ea86804201616e2de9eeb1203f9301dc75cad5c465918c8dfccce8cd3b5e4c89",
+  "patches": [
+    {
+      "id": "v1.0.1-to-v1.0.5",
+      "from": "1.0.1",
+      "to": "1.0.5",
+      "file": "patches/v1.0.1-to-v1.0.5.lypatch",
+      "sha256": "ddad7d054062fe430ac875213efd5923aef53893cb6b16b53a58646e84c20794",
+      "bytes": 2193902,
+      "lock": "patches/v1.0.1-to-v1.0.5.lylock",
+      "lock_sha256": "49faf0d67302d45e5bead2ddaad05be5cfd5e95f2604c1d16c5438cef4a0f577",
+      "notes": "主程式修正：校正後的檔名結尾改為 _1、匯出檔開著時也能覆蓋、舊版 Windows 10 的文字顯示、「關於」列出模組版本。另外包含部分模組的修正：有該模組授權的電腦，更新並重新開啟後，請再按一次「檢查更新」。"
+    }
+  ]
+}

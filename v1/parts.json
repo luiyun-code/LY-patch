@@ -2,10 +2,10 @@
  "format": 1,
  "parts": {
   "k7": {
-   "version": "1.0.1",
+   "version": "1.0.5",
    "needs": "1.0.1",
-   "bytes": 257730,
-   "sha256": "d2731799d51ae47f421d3fa69d0bc3e9660505b7aae4b5c6ec43c1ad1765d7f7"
+   "bytes": 686439,
+   "sha256": "0042e87762f49f5a8cf395c480920b54cf84434a1f2d74510074e77bebf3a31a"
   },
   "m2": {
    "version": "1.0.1",
@@ -14,10 +14,10 @@
    "sha256": "adf522c1c17ddd388a64a9b41fea060687a4a98222efbb50c0c9871bc25a9632"
   },
   "r5": {
-   "version": "1.0.1",
+   "version": "1.0.5",
    "needs": "1.0.1",
-   "bytes": 183137,
-   "sha256": "8264fe39866d553eb4133e548fc05b30cbd5a74d8ef61df80b15bfbd4483d50c"
+   "bytes": 183294,
+   "sha256": "62042e5301c1ac646ac1289aa822585b8ae8f7390b8a9c6b8c509c9da47d3b85"
   },
   "t9": {
    "version": "1.0.2",
