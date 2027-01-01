@@ -4,7 +4,7 @@
   "platform": "windows-x86_64",
   "generation": "WIN-E",
   "base_version": "1.0.1",
-  "latest_version": "1.0.5",
+  "latest_version": "1.0.9",
   "password_sha256": "ea86804201616e2de9eeb1203f9301dc75cad5c465918c8dfccce8cd3b5e4c89",
   "patches": [
     {
@@ -17,6 +17,17 @@
       "lock": "patches/v1.0.1-to-v1.0.5.lylock",
       "lock_sha256": "49faf0d67302d45e5bead2ddaad05be5cfd5e95f2604c1d16c5438cef4a0f577",
       "notes": "主程式修正：校正後的檔名結尾改為 _1、匯出檔開著時也能覆蓋、舊版 Windows 10 的文字顯示、「關於」列出模組版本。另外包含部分模組的修正：有該模組授權的電腦，更新並重新開啟後，請再按一次「檢查更新」。"
+    },
+    {
+      "id": "v1.0.5-to-v1.0.9",
+      "from": "1.0.5",
+      "to": "1.0.9",
+      "file": "patches/v1.0.5-to-v1.0.9.lypatch",
+      "sha256": "aaf701c7989dffec18b0497c2e3d5373c67ac263ba0f9ae3d922041e1569da69",
+      "bytes": 1998370,
+      "lock": "patches/v1.0.5-to-v1.0.9.lylock",
+      "lock_sha256": "b8856193623a08927f60c9cc1ddb1b6d53cbf80ea5765a6720dce32fb5d655d6",
+      "notes": "主程式：復原與重做在圖很多時更快，動力學會略過沒有數據的光譜。另外包含部分模組的更新：有該模組授權的電腦，更新並重新開啟後，請再按一次「檢查更新」。"
     }
   ]
 }
